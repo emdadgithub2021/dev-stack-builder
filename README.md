@@ -64,6 +64,8 @@ If you later add client-side routing, configure a fallback rewrite to `/index.ht
 ```text
 dev-stack-builder/
 ├── public/
+│   └── data/
+│       └── technologies.json
 ├── src/
 │   ├── components/
 │   │   ├── Brand.jsx
@@ -74,7 +76,7 @@ dev-stack-builder/
 │   │   ├── TechnologyCard.jsx
 │   │   └── TechnologySection.jsx
 │   ├── data/
-│   │   └── technologies.json
+│   │   └── technologies.json  # bundled fallback dataset
 │   ├── App.jsx
 │   ├── index.css
 │   └── main.jsx
