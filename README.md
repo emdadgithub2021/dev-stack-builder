@@ -6,11 +6,13 @@ Dev Stack provides a curated collection of 15 development tools. Users can explo
 
 ## Live Demo
 
-**Coming soon:** The live deployment URL will be added after deployment.
+**Live Website:** https://dev-stack-builder-creq.netlify.app
+
+Explore the live application and build your own personalized developer technology stack.
 
 ## GitHub Repository
 
-https://github.com/emdadgithub2021/dev-stack-builder
+**Source Code:** https://github.com/emdadgithub2021/dev-stack-builder
 
 ## Technologies Used
 
@@ -88,14 +90,15 @@ npm run preview
 
 ## Deployment
 
-This project can be deployed using Netlify, Vercel, or another static hosting provider.
+This project is deployed using Netlify and connected to the GitHub repository.
 
 ### Netlify Deployment Settings
 
 - **Build command:** `npm run build`
 - **Publish directory:** `dist`
+- **Production branch:** `main`
 
-After deployment, add the actual live website URL to the Live Demo section above.
+The website is automatically redeployed when new changes are pushed to the GitHub `main` branch.
 
 ## Project Structure
 
@@ -120,6 +123,7 @@ dev-stack-builder/
 │   └── main.jsx
 ├── index.html
 ├── package.json
+├── package-lock.json
 ├── postcss.config.js
 ├── tailwind.config.js
 ├── vite.config.js
@@ -205,7 +209,7 @@ For example, a parent can pass an `onRemove` callback to a child component. When
 
 ## Git Commit History
 
-This project includes 10 meaningful Git commits documenting the development process.
+This project includes 10 meaningful Git commits documenting the initial development process, followed by additional commits for documentation and deployment updates.
 
 1. `chore: initialize Vite React project`
 2. `style: configure global design system and app entry`
@@ -223,7 +227,6 @@ This project includes 10 meaningful Git commits documenting the development proc
 - The project uses a separate JSON file to store technology information.
 - Technology icons are loaded from public CDN URLs, so an internet connection is required to display them.
 - Social profile links should be updated with the appropriate personal profiles before final submission.
-- The Live Demo section should be updated with the actual deployed website URL.
 
 ---
 
