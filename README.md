@@ -12,7 +12,7 @@ A responsive React single-page application for exploring modern development tech
 ## Project links
 
 - **GitHub repository:** https://github.com/emdadgithub2021/dev-stack-builder
-- **Live demo:** Add the deployed Netlify URL here after deployment.
+- **Live demo:** https://dev-stack-builder-emdad.netlify.app/
 
 ## Features
 
